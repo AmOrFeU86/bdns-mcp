@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "mcp__bdns__buscar_ayudas",
+      "mcp__bdns__detalle_ayuda",
+      "mcp__bdns__ultimas_ayudas"
+    ]
+  }
+}
